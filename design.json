@@ -1,0 +1,486 @@
+{
+  "meta": {
+    "name": "Fitness Intelligence Design System",
+    "version": "1.0.0",
+    "description": "Design language for a warm, illustration-forward AI fitness app. The visual identity is organic, human-centric, and playful — built on a cream base with amber and sage green as power accents. Illustrations are the dominant visual element; UI chrome stays lightweight and recedes. Every surface is soft, rounded, and warm. Never cold. Never flat-corporate.",
+    "designPhilosophy": [
+      "Illustrations carry the emotional weight — UI chrome is secondary and subordinate to them",
+      "Warmth over precision: cream backgrounds, amber CTAs, organic shapes",
+      "Round everything — zero sharp corners anywhere in the system",
+      "High contrast between near-black text and warm cream backgrounds ensures readability",
+      "Pastel accents are never pure/saturated — always muted, skin-temperature warmth",
+      "Motion and depth via illustration overlap, not shadows or glassmorphism",
+      "Friendly and motivating — approachable sports coach aesthetic, not cold gym equipment"
+    ]
+  },
+
+  "colorPalette": {
+    "description": "Warm, muted, sun-drenched palette. Background is always cream. Accents are amber (primary CTA), sage green (AI/featured content), lavender (stats/time), and teal (decorative blobs). Never use pure white or pure black.",
+    "background": {
+      "base": "#F5EDE0",
+      "card": "#FAF4EA",
+      "surface": "#FDF8F0",
+      "heroGradientStart": "#F0C8A0",
+      "heroGradientEnd": "#F5EDE0"
+    },
+    "primary": {
+      "amber": "#E8B84B",
+      "amberLight": "#F5D07A",
+      "amberDeep": "#D4A030",
+      "description": "Main CTA color. Used for primary buttons, price/join tags, highlighted stat chips, arrow icons. Warm golden-yellow — sun, energy, action."
+    },
+    "secondary": {
+      "sageGreen": "#8FBC8B",
+      "sageLight": "#B8D8B0",
+      "sageDark": "#6A9E66",
+      "description": "Featured card backgrounds (AI Training hero card). Category icon fills. Accent text on headlines. Nature, balance, growth signal."
+    },
+    "accent": {
+      "lavender": "#C4A8D8",
+      "lavenderLight": "#DDD0EC",
+      "teal": "#5DC4BF",
+      "tealLight": "#8EDED8",
+      "salmon": "#F5A880",
+      "salmonLight": "#FAC8A8",
+      "rose": "#F0A0BC",
+      "roseLight": "#F8C8D8",
+      "description": "Used for category icon backgrounds (salmon=Cardio, rose=Yoga), stat chips (lavender=Time), and decorative blobs (teal). Each accent signals a different domain."
+    },
+    "text": {
+      "primary": "#1C1A14",
+      "secondary": "#6B6456",
+      "tertiary": "#A09080",
+      "onDark": "#FFFFFF",
+      "accentAmber": "#E8B84B",
+      "accentGreen": "#6A9E66",
+      "description": "Text is always warm-toned — near-black has a warm brown cast, never pure #000000. Secondary text for subtitles and captions. Accent-colored text used for emotional hook words in headlines."
+    },
+    "interactive": {
+      "ctaPrimary": "#1C1A14",
+      "ctaPrimaryLabel": "#FFFFFF",
+      "ctaSecondary": "#E8B84B",
+      "ctaSecondaryLabel": "#1C1A14",
+      "navInactive": "#A09080",
+      "navActive": "#1C1A14",
+      "navActiveIndicator": "#E8B84B"
+    },
+    "semantic": {
+      "beginnerLevel": "#8FBC8B",
+      "intermediateLevel": "#E8B84B",
+      "advancedLevel": "#F5A880",
+      "timeChip": "#C4A8D8",
+      "kcalChip": "#E8B84B"
+    }
+  },
+
+  "typography": {
+    "description": "Rounded humanist sans-serif throughout. Poppins or Nunito are the closest system-available matches. Font weight does the heavy lifting — hero text is Black/ExtraBold, body is Regular. Accent words in headlines switch color, not font. Line height is generous (1.3–1.4) for readability on cream backgrounds.",
+    "fontFamily": {
+      "primary": "Poppins",
+      "fallback": ["Nunito", "SF Pro Rounded", "sans-serif"],
+      "note": "Must be a rounded geometric sans. Avoid sharp-edged fonts like Roboto or Inter — they break the warmth of the design."
+    },
+    "scale": {
+      "display": {
+        "size": "36sp",
+        "weight": "800",
+        "lineHeight": "1.2",
+        "letterSpacing": "-0.5sp",
+        "usage": "Onboarding hero headline, single-screen statement text"
+      },
+      "heroTitle": {
+        "size": "28sp",
+        "weight": "700",
+        "lineHeight": "1.25",
+        "letterSpacing": "-0.3sp",
+        "usage": "Dashboard page headline, screen-level titles"
+      },
+      "sectionTitle": {
+        "size": "20sp",
+        "weight": "700",
+        "lineHeight": "1.3",
+        "letterSpacing": "0sp",
+        "usage": "Workout name on detail screen, section group titles"
+      },
+      "cardTitle": {
+        "size": "17sp",
+        "weight": "600",
+        "lineHeight": "1.35",
+        "letterSpacing": "0sp",
+        "usage": "Coach name, workout card title, exercise name in list"
+      },
+      "body": {
+        "size": "14sp",
+        "weight": "400",
+        "lineHeight": "1.5",
+        "letterSpacing": "0sp",
+        "usage": "Descriptions, meta info, card subtitles"
+      },
+      "label": {
+        "size": "12sp",
+        "weight": "500",
+        "lineHeight": "1.4",
+        "letterSpacing": "0.3sp",
+        "usage": "Category labels, stat chip labels, icon captions in nav"
+      },
+      "micro": {
+        "size": "11sp",
+        "weight": "400",
+        "lineHeight": "1.3",
+        "letterSpacing": "0.2sp",
+        "usage": "User handle (@username), secondary metadata, duration sub-labels"
+      },
+      "ctaButton": {
+        "size": "15sp",
+        "weight": "600",
+        "lineHeight": "1.0",
+        "letterSpacing": "0.2sp",
+        "usage": "All button labels"
+      },
+      "badge": {
+        "size": "11sp",
+        "weight": "700",
+        "lineHeight": "1.0",
+        "letterSpacing": "0.5sp",
+        "textTransform": "none",
+        "usage": "Duration badges on cards (e.g. '14-Day'), AI Training label"
+      }
+    }
+  },
+
+  "spacing": {
+    "description": "8dp base grid. All spacing is a multiple of 4dp minimum, 8dp standard. Screen padding is 20dp horizontal. Sections are separated by 24-28dp. Cards have 16dp internal padding. Elements within a card use 8-12dp gaps.",
+    "baseUnit": "4dp",
+    "screenPaddingHorizontal": "20dp",
+    "screenPaddingVertical": "16dp",
+    "sectionGap": "24dp",
+    "cardPadding": "16dp",
+    "elementGap": "12dp",
+    "tightGap": "8dp",
+    "microGap": "4dp",
+    "listItemHeight": "72dp",
+    "bottomNavHeight": "72dp",
+    "bottomNavPaddingBottom": "16dp"
+  },
+
+  "borderRadius": {
+    "description": "Maximum roundness everywhere. Cards use 20dp. Buttons are full pills. Small chips use 10-12dp. Category icon containers are circles. No component should ever have a corner radius under 8dp.",
+    "screen": "40dp",
+    "card": "20dp",
+    "cardLarge": "24dp",
+    "button": "999dp",
+    "chip": "10dp",
+    "categoryIcon": "50%",
+    "avatar": "50%",
+    "actionButton": "50%",
+    "badge": "6dp",
+    "listItemThumb": "12dp",
+    "minimum": "8dp"
+  },
+
+  "elevation": {
+    "description": "Shadows are soft, warm-tinted (not cool grey). Used sparingly — primarily on CTA buttons and floating action elements. Cards rarely have visible shadows; they rely on background color contrast against the cream base instead.",
+    "none": "0dp",
+    "card": "0dp (color contrast with background is sufficient)",
+    "button": "shadowColor: #C8903000, blur: 16dp, offset: 0 4dp, opacity: 0.20",
+    "floating": "shadowColor: #80501000, blur: 24dp, offset: 0 8dp, opacity: 0.25",
+    "note": "Shadows should feel like sunlight — warm amber-tinted penumbra, not cold grey drops"
+  },
+
+  "components": {
+    "heroScreen": {
+      "description": "Full-screen onboarding splash. Cream gradient background. Illustrated character takes ~60% of vertical space, bleeds to bottom edge. Logo top-left. Decorative floating icons (dumbbell, lightning bolt, diamond) scattered with low opacity around the illustration. Single dark pill CTA at bottom.",
+      "background": "linearGradient(180deg, #F0E8D0 0%, #F5EDE0 100%)",
+      "illustrationPlacement": "Bottom-aligned, center-horizontal, extends past bottom screen edge. Character is the primary focal point.",
+      "floatingDecorations": {
+        "style": "Outline/line icons, 20-32dp size, rotated at slight angles",
+        "opacity": "0.35-0.50",
+        "colors": ["#1C1A14", "#8FBC8B", "#E8B84B"],
+        "placement": "Scattered asymmetrically — top-right quadrant and mid-left, avoiding the character face"
+      },
+      "decorativeBlob": {
+        "shape": "Circle, ~80dp diameter",
+        "color": "#5DC4BF",
+        "placement": "Top-right corner, partially off-screen",
+        "opacity": "1.0"
+      },
+      "headline": {
+        "layout": "Two lines. Line 1: dark text. Line 2: amber accent text.",
+        "alignment": "Left-aligned, 20dp from left edge"
+      },
+      "ctaButton": {
+        "style": "Dark pill with right-side amber circular arrow icon",
+        "background": "#1C1A14",
+        "labelColor": "#FFFFFF",
+        "iconBackground": "#E8B84B",
+        "iconColor": "#1C1A14",
+        "width": "70% of screen width",
+        "height": "56dp",
+        "alignment": "Left-aligned or center-aligned at bottom"
+      }
+    },
+
+    "profileHeader": {
+      "description": "Home screen top row. Avatar with circular crop, username and handle stacked vertically, notification bell icon on far right inside a circular outlined container.",
+      "avatarSize": "44dp",
+      "avatarBorderRadius": "50%",
+      "notificationButton": {
+        "size": "44dp",
+        "shape": "Circle",
+        "background": "transparent",
+        "border": "1.5dp solid #D4C8B8",
+        "iconColor": "#1C1A14",
+        "iconStyle": "Outline"
+      }
+    },
+
+    "heroFeatureCard": {
+      "description": "Primary content card on Home. Used for AI Training. Sage green background. Coach illustration on right side, partially overflowing card top edge. Metadata rows on left, dark CTA button at bottom of card.",
+      "background": "#A8D0A0",
+      "backgroundGradient": "linearGradient(135deg, #8FBC8B 0%, #B8D8A8 100%)",
+      "borderRadius": "20dp",
+      "padding": "16dp",
+      "labelChip": {
+        "style": "Small inline chip, top of card",
+        "background": "rgba(255,255,255,0.35)",
+        "textColor": "#1C1A14",
+        "borderRadius": "999dp",
+        "padding": "4dp 10dp",
+        "prefixIcon": "✦ sparkle"
+      },
+      "metaRow": {
+        "iconColor": "#1C1A14",
+        "iconStyle": "Outline, 16dp",
+        "textColor": "#2A2318",
+        "gap": "8dp"
+      },
+      "ctaButton": {
+        "style": "Dark full-width pill inside the card",
+        "background": "#1C1A14",
+        "labelColor": "#FFFFFF",
+        "height": "44dp"
+      },
+      "illustrationPlacement": "Right half of card, bottom-anchored, overflows top edge of card by ~20dp"
+    },
+
+    "categoryIconGrid": {
+      "description": "Horizontal scrollable row of category icons. Each item: circular icon container with pastel fill, icon inside, label below. Minimal tap state highlight.",
+      "itemWidth": "72dp",
+      "containerSize": "56dp",
+      "containerShape": "Circle (50% borderRadius)",
+      "iconSize": "24dp",
+      "iconStyle": "Line/outline with slight weight, warm colors",
+      "labelStyle": "micro typography, textColor: #6B6456",
+      "gap": "16dp",
+      "categoryColors": {
+        "cardio": "#F5A880",
+        "strength": "#8FBC8B",
+        "balance": "#B8E0D8",
+        "yoga": "#F0A0BC",
+        "default": "#E8D8C8"
+      }
+    },
+
+    "workoutCard": {
+      "description": "Horizontal scrollable recommendation cards. Fixed width ~200dp. Rounded card, background image or illustration, stacked user avatar group at bottom-left, duration badge top-right, amber Join pill bottom-left.",
+      "width": "200dp",
+      "borderRadius": "20dp",
+      "background": "#FAF4EA",
+      "padding": "12dp",
+      "durationBadge": {
+        "background": "#E8B84B",
+        "textColor": "#1C1A14",
+        "borderRadius": "6dp",
+        "padding": "3dp 8dp",
+        "fontWeight": "700",
+        "fontSize": "11sp"
+      },
+      "avatarStack": {
+        "avatarSize": "22dp",
+        "overlap": "-8dp",
+        "borderColor": "#FFFFFF",
+        "borderWidth": "2dp"
+      },
+      "joinButton": {
+        "background": "#E8B84B",
+        "textColor": "#1C1A14",
+        "borderRadius": "999dp",
+        "padding": "6dp 16dp",
+        "fontWeight": "600"
+      }
+    },
+
+    "statChip": {
+      "description": "Used on workout detail screen to show Level, Kcal, and Time as a row of 3 colored pill chips. Each has an icon top-center, value bold center, label small below.",
+      "layout": "Row of 3, equal width, ~110dp each",
+      "height": "72dp",
+      "borderRadius": "16dp",
+      "padding": "10dp 12dp",
+      "iconSize": "20dp",
+      "iconStyle": "Outline",
+      "valueTypography": "cardTitle (17sp, 600)",
+      "labelTypography": "micro (11sp, 400)",
+      "variants": {
+        "level": { "background": "#B8D8A8", "iconColor": "#3A7A36", "textColor": "#1C1A14" },
+        "kcal": { "background": "#F5D07A", "iconColor": "#A06010", "textColor": "#1C1A14" },
+        "time": { "background": "#DDD0EC", "iconColor": "#6040A0", "textColor": "#1C1A14" }
+      }
+    },
+
+    "exerciseListItem": {
+      "description": "Rows in the exercise list on the workout detail screen. Thumbnail left (rounded square), exercise name + sets/difficulty text center, time value + unit right-aligned. Whole row is cream card with subtle background.",
+      "height": "72dp",
+      "background": "#FAF4EA",
+      "borderRadius": "14dp",
+      "padding": "12dp 16dp",
+      "thumbnail": {
+        "size": "48dp",
+        "borderRadius": "12dp",
+        "background": "#F0E8D8"
+      },
+      "difficultyDot": {
+        "size": "6dp",
+        "shape": "Circle",
+        "colors": { "low": "#8FBC8B", "medium": "#E8B84B", "high": "#F5A880" }
+      },
+      "timeValue": {
+        "typography": "cardTitle (17sp, 600)",
+        "color": "#1C1A14"
+      },
+      "timeUnit": {
+        "typography": "micro (11sp, 400)",
+        "color": "#A09080"
+      }
+    },
+
+    "primaryCTAButton": {
+      "description": "The system's main action button. Full-width pill shape, near-black background, white label. Used at screen bottom for 'Start Workout', 'Start Now', 'Get Started'. Warm subtle shadow.",
+      "background": "#1C1A14",
+      "labelColor": "#FFFFFF",
+      "borderRadius": "999dp",
+      "height": "56dp",
+      "horizontalMargin": "20dp",
+      "typography": "ctaButton",
+      "shadow": "shadowColor: #80281000, blur: 16dp, offset: 0 4dp, opacity: 0.20"
+    },
+
+    "secondaryCTAButton": {
+      "description": "Amber pill button. Used for 'Join' actions and secondary actions inside cards.",
+      "background": "#E8B84B",
+      "labelColor": "#1C1A14",
+      "borderRadius": "999dp",
+      "height": "40dp",
+      "paddingHorizontal": "20dp",
+      "typography": "ctaButton"
+    },
+
+    "circularActionButton": {
+      "description": "Back button and header action buttons (calendar, notification). Circular, cream/white background, outline icon.",
+      "size": "40dp",
+      "background": "#FAF4EA",
+      "borderRadius": "50%",
+      "iconSize": "20dp",
+      "iconColor": "#1C1A14",
+      "iconStyle": "Outline, 1.5dp stroke",
+      "shadow": "shadowColor: #60281000, blur: 8dp, offset: 0 2dp, opacity: 0.12"
+    },
+
+    "bottomNavigationBar": {
+      "description": "5-item tab bar. Icon + label for each. Center item (active workout) is elevated with a circular dark background — acts as a FAB-style focal point. Inactive items use muted brown-grey. Active non-center item highlights icon and label in near-black.",
+      "background": "#FFFFFF",
+      "height": "72dp",
+      "paddingBottom": "16dp",
+      "borderTopRadius": "24dp",
+      "shadow": "shadowColor: #40281000, blur: 20dp, offset: 0 -4dp, opacity: 0.08",
+      "item": {
+        "iconSize": "24dp",
+        "labelStyle": "micro typography",
+        "inactiveColor": "#A09080",
+        "activeColor": "#1C1A14"
+      },
+      "centerItem": {
+        "containerSize": "52dp",
+        "containerBackground": "#1C1A14",
+        "iconColor": "#FFFFFF",
+        "borderRadius": "50%",
+        "marginBottom": "16dp"
+      }
+    },
+
+    "sectionHeader": {
+      "description": "Row with section title on left, 'See all' text link on right. Consistent spacing above/below.",
+      "titleStyle": "cardTitle typography, color: #1C1A14",
+      "actionStyle": "label typography, color: #E8B84B, fontWeight: 600",
+      "marginBottom": "12dp",
+      "marginTop": "24dp"
+    },
+
+    "avatar": {
+      "sizes": { "small": "32dp", "medium": "44dp", "large": "64dp" },
+      "borderRadius": "50%",
+      "border": "2dp solid #FAF4EA"
+    },
+
+    "illustrationHero": {
+      "description": "Full-bleed illustration at top of detail screens. Character illustration, no border, bleeds edge-to-edge. Background transitions from illustrated area into cream via gradient overlay. Warm peach-to-cream gradient at the bottom of illustration area ensures text legibility below.",
+      "gradientOverlay": "linearGradient(180deg, transparent 60%, #F5EDE0 100%)",
+      "heightRatio": "45% of screen height",
+      "style": "Cartoon/comic illustration with warm skin tones, action pose, white or transparent background rendered over app gradient"
+    }
+  },
+
+  "illustrationStyle": {
+    "description": "Illustrations are the design's soul. They must be cartoon/comic style — semi-realistic proportions but with clean, bold outlines and flat color fills. Warm skin tones only. Characters are athletic, healthy, motivated. Never photorealistic. Never abstract geometric.",
+    "style": "Comic/cartoon, clean outlines, flat fill with minimal shading",
+    "characterTone": "Warm, inclusive, athletic — characters feel aspirational but friendly",
+    "skinTones": "Warm amber-peach range — must harmonize with the cream palette",
+    "outlineWeight": "2-3dp clean line",
+    "colorApproach": "Flat fill colors with single-direction ambient shading. No gradients on character fills.",
+    "placement": [
+      "Onboarding: character dominates 60%+ of screen, bottom-anchored",
+      "Hero cards: character bleeds over top card edge, right-anchored",
+      "Detail screens: full-width hero illustration, top-anchored, transitions into UI via gradient"
+    ]
+  },
+
+  "motionAndInteraction": {
+    "description": "Transitions should feel physical and warm — spring-based, not linear. Cards spring slightly on press. CTAs compress on tap. Screen transitions are horizontal slide or upward sheet present.",
+    "defaultDuration": "280ms",
+    "defaultEasing": "spring(damping: 0.75, stiffness: 300)",
+    "pressState": "scale(0.96), opacity 0.90 on press",
+    "screenTransition": "horizontal slide (push navigation), upward sheet (modal/detail)",
+    "cardEntrance": "fade + translateY(16dp) → 0, staggered 60ms per card"
+  },
+
+  "iconography": {
+    "style": "Outline/line icons with rounded caps and joins. Stroke weight ~1.5-2dp. Never filled icons except when used as active state.",
+    "recommendedLibraries": ["Phosphor Icons (Regular)", "Lucide", "Heroicons (Outline)"],
+    "size": {
+      "navigation": "24dp",
+      "card": "20dp",
+      "inline": "16dp",
+      "chip": "16dp"
+    },
+    "color": {
+      "default": "#1C1A14",
+      "muted": "#A09080",
+      "onAccent": "#FFFFFF",
+      "onDarkButton": "#FFFFFF"
+    }
+  },
+
+  "layoutPrinciples": {
+    "description": "Single-column vertical scroll. Horizontal scroll only for category rows and recommendation cards. Cards never full-bleed — always 20dp margin. Bottom CTA is sticky/fixed, always within thumb reach. Status bar area is always transparent, content flows under it.",
+    "grid": "Single column, 20dp horizontal padding",
+    "scrollDirection": "Vertical primary, horizontal secondary (row lists only)",
+    "stickyElements": ["Bottom CTA on detail screens", "Bottom navigation bar"],
+    "safeAreas": "Respect top and bottom safe area insets. Bottom nav + CTA must clear home indicator.",
+    "contentHierarchy": [
+      "1. Illustration / hero visual (emotion + context)",
+      "2. Headline (what + why)",
+      "3. Primary action card / CTA (conversion)",
+      "4. Category navigation (exploration)",
+      "5. Content lists (discovery)"
+    ]
+  }
+}
